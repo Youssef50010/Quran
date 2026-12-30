@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>جزء عمّة - الشيخ عبدرحمن حسن | حصري</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cairo',sans-serif;background:#050d08;color:#fff;min-height:100vh;overflow-x:hidden}
+.stars{position:fixed;inset:0;z-index:0;pointer-events:none}
+.star{position:absolute;width:3px;height:3px;background:#f5d76e;border-radius:50%;animation:float 5s ease-in-out infinite;box-shadow:0 0 10px #f5d76e}
+@keyframes float{0%,100%{transform:translateY(0);opacity:.3}50%{transform:translateY(-25px);opacity:1}}
+.orb{position:fixed;border-radius:50%;filter:blur(70px);opacity:.3;z-index:0;pointer-events:none}
+.orb1{width:300px;height:300px;background:#1a7a3c;top:-80px;left:-80px;animation:orb 8s infinite}
+.orb2{width:260px;height:260px;background:#c9a227;bottom:100px;right:-90px;animation:orb 10s infinite reverse}
+@keyframes orb{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+header{position:relative;z-index:2;text-align:center;padding:30px 14px 10px}
+.exclusive{display:inline-flex;gap:8px;align-items:center;background:linear-gradient(90deg,#c9a227,#f5d76e,#c9a227);color:#000;font-weight:900;padding:7px 16px;border-radius:999px;font-size:13px;box-shadow:0 0 25px rgba(245,215,110,.5);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+h1{font-family:'Amiri',serif;font-size:58px;line-height:1.1;margin:12px 0 2px;background:linear-gradient(180deg,#fff,#f5d76e);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sub{color:#b7d6c2;font-size:14px}
+.sheikh-hero{margin:18px auto 0;max-width:560px;background:linear-gradient(135deg,#1a4d2e,#0b1d13);border:2px solid #c9a227;border-radius:24px;padding:16px;display:flex;gap:14px;align-items:center;text-align:right;box-shadow:0 15px 40px rgba(0,0,0,.5)}
+.avatar{width:72px;height:72px;flex-shrink:0;border-radius:50%;background:linear-gradient(135deg,#f5d76e,#c9a227);color:#000;display:grid;place-items:center;font-size:32px;border:3px solid #fff;box-shadow:0 0 20px #f5d76e}
+.sheikh-hero b{font-size:19px;line-height:1.3;display:block}
+.sheikh-hero p{font-size:12px;color:#cfe8d8;margin-top:4px}
+.sheikh-hero .tag{background:#f5d76e;color:#000;font-size:11px;font-weight:900;padding:3px 10px;border-radius:99px;display:inline-block;margin-top:7px}
+.actions{display:flex;gap:10px;justify-content:center;margin:16px 0;flex-wrap:wrap;position:relative;z-index:2}
+.big-btn{border:0;padding:13px 20px;border-radius:16px;font-family:inherit;font-weight:900;font-size:14px;cursor:pointer}
+.big-btn:active{transform:scale(.95)}
+.btn-gold{background:linear-gradient(90deg,#c9a227,#f5d76e);color:#000;box-shadow:0 8px 25px rgba(201,162,39,.45)}
+.btn-dark{background:#142e20;color:#fff;border:1px solid #2a5a3d}
+.progress-wrap{max-width:560px;margin:0 auto;padding:0 16px;position:relative;z-index:2}
+.progress{height:10px;background:#1a2e22;border-radius:99px;overflow:hidden}
+.bar{height:100%;width:0;background:linear-gradient(90deg,#c9a227,#f5d76e,#2eff7a);transition:width .5s}
+.progress-text{text-align:center;font-size:12px;color:#a8c8b6;margin-top:6px}
+.search-wrap{padding:16px;position:relative;z-index:2;max-width:620px;margin:0 auto}
+.search{width:100%;padding:14px 16px;border-radius:16px;border:1px solid #2a5a3d;background:rgba(20,46,32,.95);color:#fff;font-family:inherit;font-size:16px;outline:none}
+.list{position:relative;z-index:2;padding:0 14px 150px;max-width:620px;margin:0 auto;display:grid;gap:13px}
+.card{background:linear-gradient(135deg,rgba(26,77,46,.9),rgba(11,29,19,.95));border:1px solid rgba(245,215,110,.22);border-radius:22px;padding:14px;display:flex;gap:12px;align-items:center;position:relative;overflow:hidden;animation:cardIn .4s ease both}
+@keyframes cardIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.card.playing{border-color:#2eff7a;box-shadow:0 0 25px rgba(46,255,122,.25)}
+/* الدايرة - بتتظبط لو الاسم طويل */
+.num{width:62px;height:62px;flex-shrink:0;border:2px solid #c9a227;border-radius:50%;display:grid;place-items:center;background:#07140d;color:#f5d76e;text-align:center;line-height:1.15;padding:5px;overflow:hidden}
+.num span{font-family:'Amiri',serif;font-weight:700;word-break:break-word;display:block}
+.info{flex:1;min-width:0}
+.info h3{font-family:'Amiri',serif;line-height:1.25;word-break:break-word;white-space:normal}
+.info p{font-size:11px;color:#9db8a8}
+.info .sheikh-mini{font-size:10px;color:#f5d76e;font-weight:800;margin-top:2px}
+.status{font-size:11px;font-weight:800;margin-top:5px}
+.status.ok{color:#7dff9a}.status.no{color:#ffb84d}.status.err{color:#ff7d7d}
+.eq{display:none;gap:2px;margin-top:6px}.card.playing .eq{display:flex}
+.eq span{width:4px;background:#2eff7a;border-radius:2px;animation:eq .7s infinite}
+.eq span:nth-child(2){animation-delay:.15s}.eq span:nth-child(3){animation-delay:.3s}
+@keyframes eq{0%,100%{height:6px}50%{height:18px}}
+.btns{display:flex;flex-direction:column;gap:7px}
+.mini{border:0;padding:10px 10px;border-radius:12px;font-family:inherit;font-weight:900;font-size:13px;cursor:pointer;min-width:88px;transition:.15s}
+.mini:active{transform:scale(.93)}
+.mini.play{background:#fff;color:#000}
+.mini.dl{background:linear-gradient(90deg,#c9a227,#f5d76e);color:#000}
+.mini:disabled{opacity:.6}
+.player{position:fixed;bottom:0;left:0;right:0;z-index:20;background:rgba(7,20,13,.97);border-top:2px solid #c9a227;padding:14px 16px;display:none}
+.player.show{display:block;animation:up .3s ease}
+@keyframes up{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.p-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.p-top b{font-family:'Amiri',serif;font-size:21px;color:#f5d76e;line-height:1.2}
+.p-top small{display:block;color:#9db8a8;font-size:11px}
+.p-top .sheikh-label{background:#c9a227;color:#000;font-size:10px;font-weight:900;padding:3px 8px;border-radius:99px}
+audio{width:100%;height:42px}
+.close{background:#222;border:0;color:#fff;width:32px;height:32px;border-radius:50%;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div><div class="orb orb1"></div><div class="orb orb2"></div>
+
+<header>
+  <div class="exclusive">⭐ مخصوص للشيخ عبدرحمن حسن ⭐</div>
+  <h1>أناشيد و أيات قرآنية</h1>
+  <p class="sub">أناشيد و قرآن • بصوت الشيخ فقط</p>
+  <div class="sheikh-hero">
+    <div class="avatar">🎙️</div>
+    <div style="flex:1">
+      <b>الشيخ عبدرحمن حسن</b>
+      <p>القارئ الوحيد في هذا الموقع • كل الأناشيد والقرآن بصوته هو فقط • لا يوجد قارئ آخر</p>
+      <span class="tag">✦ نسخة حصرية للشيخ عبدرحمن حسن ✦</span>
+    </div>
+    <div style="font-size:28px">🕌</div>
+  </div>
+</header>
+
+<div class="actions">
+  <button class="big-btn btn-gold" onclick="downloadAll()">⬇️ تحميل الكل - بصوت الشيخ عبدرحمن حسن</button>
+  <button class="big-btn btn-dark" onclick="playAll()">▶️ تشغيل متواصل - بصوت الشيخ عبدرحمن حسن</button>
+</div>
+<div class="progress-wrap"><div class="progress"><div class="bar" id="bar"></div></div><div class="progress-text" id="progressText">لم يتم تحميل أي ملف بعد</div></div>
+
+<div class="search-wrap"><input id="search" class="search" placeholder="🔍 ابحث... النبأ، الشمس، أنشودة طه"></div>
+
+<div class="list" id="list"></div>
+
+<div class="player" id="player">
+  <div class="p-top"><div><b id="pTitle">—</b><small>القارئ: الشيخ عبدرحمن حسن</small></div><div style="display:flex;gap:8px;align-items:center"><span class="sheikh-label">حصري للشيخ عبدرحمن حسن</span><button class="close" onclick="closePlayer()">✕</button></div></div>
+  <audio id="audio" controls controlsList="nodownload" onended="nextSurah()"></audio>
+  <p style="font-size:11px;color:#7fa393;margin-top:6px;text-align:center">يتم التشغيل من السيرفر - بصوت الشيخ عبدرحمن حسن</p>
+</div>
+
+<script>
+// ============================================================
+// عشان تضيف أنشودة أو سورة، زود سطر واحد بس هنا:
+// مثال: "أنشودة طه",
+// مثال: "النبأ",
+// الاسم اللي هتكتبه هنا هيتحط في الدايرة وفي العنوان مع بعض
+// ============================================================
+const ITEMS = [
+  "موسي"
+];
+
+// ===== السيرفر =====
+// لو ملفاتك في مجلد audio جنب الملف، سيبها كده:
+// هتحول الاسم لـ ملف: "النبأ" -> audio/النبأ.mp3 ، "أنشودة طه" -> audio/أنشودة طه.mp3
+// لو ملفاتك على سيرفر تاني، غير السطر ده للينك السيرفر:
+// مثال: const SERVER = "https://mysite.com/audio/";
+const SERVER = "audio/";
+const getFile = (name) => SERVER + encodeURIComponent(name) + ".mp3";
+const CACHE = 'juz-amma-sayed-mohamed-v4';
+let currentName=null, autoPlay=false;
+
+// ===== الخط بيصغر لو الاسم طويل =====
+function fitSize(name){
+  const len = name.length;
+  if(len <= 6) return {circle: 22, title: 26};
+  if(len <= 10) return {circle: 17, title: 23};
+  if(len <= 16) return {circle: 13, title: 20};
+  if(len <= 24) return {circle: 11, title: 18};
+  return {circle: 10, title: 16};
+}
+
+const starsDiv=document.getElementById('stars');
+for(let i=0;i<45;i++){const s=document.createElement('div');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*5)+'s';starsDiv.appendChild(s)}
+
+async function verify(name){
+  try{const c=await caches.open(CACHE);const r=await c.match(getFile(name));if(!r)return{ok:false};const b=await r.blob();if(b.size<30000)return{ok:false,bad:true,size:b.size};return{ok:true,size:b.size}}catch{return{ok:false}}
+}
+function updateProgress(){
+  const done=document.querySelectorAll('.card[data-done="1"]').length;
+  const pct=Math.round(done/ITEMS.length*100);
+  document.getElementById('bar').style.width=pct+'%';
+  document.getElementById('progressText').innerText = done===0 ? 'لم يتم تحميل أي ملف بعد - بصوت الشيخ عبدرحمن حسن' : `تم تحميل ${done} من ${ITEMS.length} بصوت الشيخ عبدرحمن حسن • ${pct}%`;
+}
+async function downloadOne(name, btn, status){
+  btn.disabled=true;btn.innerText='جارى...';status.innerText='⏳ جاري تحميل صوت الشيخ عبدرحمن حسن والتأكد من الملف...';status.className='status';
+  try{
+    const cache=await caches.open(CACHE);
+    const res=await fetch(getFile(name));
+    if(!res.ok) throw new Error('ملف الشيخ مش موجود - حط ملف '+name+'.mp3 في مجلد audio');
+    const blob=await res.blob();
+    if(blob.size<30000) throw new Error('ملف الشيخ ناقص أو بايظ - حجمه '+Math.round(blob.size/1024)+' KB');
+    await cache.put(getFile(name), new Response(blob));
+    document.querySelector(`[data-name="${CSS.escape(name)}"]`).dataset.done='1';
+    status.innerText='✅ محمل ومتأكد منه - بصوت الشيخ عبدرحمن حسن - '+(blob.size/1024/1024).toFixed(1)+' MB - يشتغل بدون نت';status.className='status ok';
+    btn.innerText='✅ محمل';btn.disabled=true;
+    updateProgress();
+  }catch(e){status.innerText='❌ '+e.message;status.className='status err';btn.innerText='حاول تاني';btn.disabled=false}
+}
+// ===== التشغيل: من السيرفر على طول =====
+function play(name){
+  document.querySelectorAll('.card').forEach(c=>c.classList.remove('playing'));
+  const card=document.querySelector(`[data-name="${CSS.escape(name)}"]`);
+  if(card) card.classList.add('playing');
+  currentName=name;
+  document.getElementById('pTitle').innerText = name + ' - الشيخ عبدرحمن حسن';
+  const audio=document.getElementById('audio');
+  audio.src = getFile(name); // من السيرفر مباشرة
+  document.getElementById('player').classList.add('show');
+  audio.play().catch(()=>{});
+}
+function nextSurah(){if(!autoPlay)return;const idx=ITEMS.indexOf(currentName);const next=ITEMS[idx+1];if(next)play(next);else{autoPlay=false;alert('🎉 خلصت الكل بصوت الشيخ عبدرحمن حسن، تقبل الله')}}
+function closePlayer(){document.getElementById('player').classList.remove('show');document.getElementById('audio').pause();document.querySelectorAll('.card').forEach(c=>c.classList.remove('playing'))}
+function playAll(){autoPlay=true;play(ITEMS[0])}
+async function downloadAll(){
+  if(!confirm('هتحمل الكل بصوت الشيخ عبدرحمن حسن مرة واحدة؟'))return;
+  for(const name of ITEMS){const card=document.querySelector(`[data-name="${CSS.escape(name)}"]`);if(!card)continue;const dl=card.querySelector('.dl-btn');const st=card.querySelector('.status');const v=await verify(name);if(v.ok)continue;await downloadOne(name,dl,st)}
+  alert('✅ خلص تحميل الكل بصوت الشيخ عبدرحمن حسن، دلوقتي كله يشتغل بدون نت');
+}
+async function render(filter=''){
+  const list=document.getElementById('list');list.innerHTML='';let i=0;
+  for(const name of ITEMS){
+    if(filter && !name.includes(filter)) continue;
+    const sz = fitSize(name);
+    const div=document.createElement('div');div.className='card';div.setAttribute('data-name',name);div.style.animationDelay=(i*0.04)+'s';i++;
+    div.innerHTML=`
+    <div class="num"><span style="font-size:${sz.circle}px">${name}</span></div>
+    <div class="info"><h3 style="font-size:${sz.title}px">${name}</h3><p>جزء عمّة • أناشيد وقرآن</p><div class="sheikh-mini">🎙️ الشيخ عبدرحمن حسن</div><div class="status">جارى الفحص...</div><div class="eq"><span></span><span></span><span></span></div></div>
+    <div class="btns"><button class="mini play">▶ تشغيل</button><button class="mini dl dl-btn">⬇ تحميل</button></div>`;
+    list.appendChild(div);
+    const playBtn=div.querySelector('.play');const dl=div.querySelector('.dl-btn');const st=div.querySelector('.status');
+    // التشغيل شغال على طول من السيرفر، مش محتاج تحميل
+    playBtn.onclick=()=>play(name);
+    const v=await verify(name);
+    if(v.ok){
+      st.innerText='✅ محمل ومتأكد منه - بصوت الشيخ عبدرحمن حسن - '+(v.size/1024/1024).toFixed(1)+' MB - يشتغل بدون نت';st.className='status ok';div.dataset.done='1';
+      dl.innerText='✅ محمل';dl.disabled=true;
+    } else if(v.bad){
+      st.innerText='⚠️ ملف الشيخ بايظ، حمله تاني';st.className='status err';dl.onclick=()=>downloadOne(name,dl,st);
+    } else {
+      st.innerText='';st.className='status no';dl.onclick=()=>downloadOne(name,dl,st);
+    }
+  }
+  updateProgress();
+}
+document.getElementById('search').addEventListener('input',e=>render(e.target.value.trim()));
+render();
+</script>
+</body>
+</html>
